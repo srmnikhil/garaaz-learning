@@ -93,6 +93,8 @@ This marked the beginning of my technical contributions at Garaaz.
 
 Day 1 was focused on understanding the foundation before contributing to the system.
 
+---
+
 # 📘 Day 2
 
 ## 📚 Learning & Exploration
