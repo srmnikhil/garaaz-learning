@@ -92,3 +92,48 @@ This marked the beginning of my technical contributions at Garaaz.
 - Started learning Retool
 
 Day 1 was focused on understanding the foundation before contributing to the system.
+
+# 📘 Day 2
+
+## 📚 Learning & Exploration
+
+On Day 2, I continued diving deeper into **Retool** and successfully gained a solid understanding of how it is used internally at Garaaz.
+
+I explored:
+- Data binding in Retool
+- Query configuration
+- Components and layout structure
+- Interaction between APIs and UI components
+- Basic debugging within Retool workflows
+
+This helped me understand how operational dashboards and internal tools are built and maintained.
+
+---
+
+## 🧠 Understanding the Task
+
+I was assigned my first hands-on task:  
+**To build an Anomaly Dashboard using Retool.**
+
+Before starting implementation, I discussed the context of the task in detail with **Sameer** to clearly understand:
+
+- What qualifies as an anomaly
+- Business impact of anomalies
+- Data sources involved
+- Expected user behavior on the dashboard
+- How the dashboard would be used operationally
+
+This discussion helped me align the technical implementation with business intent.
+
+---
+
+## 🛠 Implementation Started
+
+After gathering the full context, I began working on:
+
+- Designing the dashboard layout
+- Structuring queries
+- Identifying relevant data points
+- Mapping anomaly conditions to UI components
+
+Day 2 marked my transition from learning mode to execution mode.
